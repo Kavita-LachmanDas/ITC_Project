@@ -136,9 +136,17 @@ ul  { list-style: none; padding: 0; margin: 0; }
 #header {
   position: fixed;
   top: 0; left: 0; right: 0;
-  z-index: 9999;
+  z-index: 10000;
   padding: 18px 0;
   transition: background 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
+  /* Fix: create stacking context so all children (toggler, collapse) sit above page */
+  isolation: isolate;
+}
+
+/* Fix: the container inside header must not suppress stacking */
+#header .container {
+  position: relative;
+  z-index: 10000;
 }
 
 @supports (animation-timeline: scroll()) {
@@ -148,13 +156,26 @@ ul  { list-style: none; padding: 0; margin: 0; }
     animation-range: 60px 180px;
   }
   @keyframes headerDark {
-    from { background: transparent; padding: 20px 0; box-shadow: none; }
-    to   { background: var(--dark-nav); padding: 11px 0; box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+    from {
+      background: transparent;
+      padding: 20px 0;
+      box-shadow: none;
+      /* z-index intentionally NOT animated — stays fixed at 10000 */
+    }
+    to {
+      background: var(--dark-nav);
+      padding: 11px 0;
+      box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+    }
   }
 }
 
 @supports not (animation-timeline: scroll()) {
-  #header { background: rgba(10,14,20,0.92); padding: 13px 0; box-shadow: 0 4px 30px rgba(0,0,0,0.4); }
+  #header {
+    background: rgba(10,14,20,0.92);
+    padding: 13px 0;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.4);
+  }
 }
 
 .logo {
@@ -213,19 +234,60 @@ ul  { list-style: none; padding: 0; margin: 0; }
   border: 1px solid rgba(255,255,255,0.25) !important;
   padding: 7px 11px;
   border-radius: 8px !important;
+  /* Fix: ensure toggler is always above hero overlay and any pseudo-elements */
+  position: relative;
+  z-index: 10001;
+  flex-shrink: 0;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(24,210,110,0.35) !important;
+  outline: none !important;
+}
+
+.navbar-toggler:active {
+  opacity: 0.85;
 }
 
 .navbar-toggler-icon {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255%2C255%2C255%2C0.85%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  pointer-events: none; /* icon itself should not intercept clicks */
+}
+
+/* Fix: navbar and its inner container must form their own stacking context */
+.navbar-custom {
+  padding: 0;
+  position: relative;
+  z-index: 10000;
 }
 
 @media (max-width: 991px) {
+  /* Fix: collapse menu must sit above page content */
   #header .navbar-collapse {
     background: rgba(10,14,20,0.98);
     padding: 20px 24px;
     border-radius: 0 0 var(--radius) var(--radius);
     margin-top: 12px;
     border-top: 1px solid rgba(24,210,110,0.15);
+    position: relative;
+    z-index: 10000;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+
+  /* Fix: nav links in mobile menu need enough tap area */
+  .navbar-custom .navbar-nav .nav-link {
+    padding: 11px 8px !important;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .navbar-custom .navbar-nav .nav-item:last-child .nav-link {
+    border-bottom: none;
+  }
+
+  /* Fix: underline animation off on mobile (causes layout shift) */
+  .navbar-custom .navbar-nav .nav-link::after {
+    display: none;
   }
 }
 
