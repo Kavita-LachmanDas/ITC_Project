@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a28"/>
+      <stop offset="100%" style="stop-color:#2a1a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg2)"/>
+  <!-- Two phones side by side -->
+  <!-- Phone 1 -->
+  <rect x="160" y="40" width="130" height="260" rx="20" fill="#1e1e2e"/>
+  <rect x="164" y="44" width="122" height="252" rx="18" fill="#0d0d1e"/>
+  <!-- Notch -->
+  <rect x="205" y="44" width="40" height="12" rx="6" fill="#1e1e2e"/>
+  <!-- Health app screen -->
+  <rect x="164" y="56" width="122" height="240" rx="8" fill="#0d0d1e"/>
+  <!-- Health header -->
+  <rect x="164" y="56" width="122" height="40" rx="8" fill="#1a0a28"/>
+  <text x="225" y="72" font-family="Arial" font-size="9" font-weight="bold" fill="#ff6b9d" text-anchor="middle">HealthTrack</text>
+  <text x="225" y="85" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Monday, Dec 14</text>
+  <!-- Heart rate circle -->
+  <circle cx="225" cy="140" r="42" fill="none" stroke="#1a1a2e" stroke-width="8"/>
+  <circle cx="225" cy="140" r="42" fill="none" stroke="#ff6b9d" stroke-width="4" stroke-dasharray="195 265" stroke-dashoffset="0"/>
+  <text x="225" y="136" font-family="Arial" font-size="18" font-weight="bold" fill="#ff6b9d" text-anchor="middle">78</text>
+  <text x="225" y="148" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">BPM</text>
+  <!-- Stats row -->
+  <rect x="174" y="195" width="34" height="34" rx="4" fill="#1a1a2e"/>
+  <text x="191" y="208" font-family="Arial" font-size="7" fill="#aaa" text-anchor="middle">Steps</text>
+  <text x="191" y="220" font-family="Arial" font-size="9" font-weight="bold" fill="#18d26e" text-anchor="middle">8.4K</text>
+  <rect x="212" y="195" width="34" height="34" rx="4" fill="#1a1a2e"/>
+  <text x="229" y="208" font-family="Arial" font-size="7" fill="#aaa" text-anchor="middle">Sleep</text>
+  <text x="229" y="220" font-family="Arial" font-size="9" font-weight="bold" fill="#3498db" text-anchor="middle">7.2h</text>
+  <rect x="250" y="195" width="34" height="34" rx="4" fill="#1a1a2e"/>
+  <text x="267" y="208" font-family="Arial" font-size="7" fill="#aaa" text-anchor="middle">Cals</text>
+  <text x="267" y="220" font-family="Arial" font-size="9" font-weight="bold" fill="#f39c12" text-anchor="middle">1840</text>
+  <!-- Chart mini -->
+  <polyline points="174,265 185,255 196,260 207,248 218,252 229,244 240,250 251,240 262,246 273,238 284,244" fill="none" stroke="#ff6b9d" stroke-width="2"/>
+  <polyline points="174,275 185,270 196,272 207,265 218,268 229,262 240,266 251,258 262,263 273,255 284,260" fill="none" stroke="#18d26e" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Phone 2 -->
+  <rect x="310" y="60" width="130" height="260" rx="20" fill="#1e1e2e"/>
+  <rect x="314" y="64" width="122" height="252" rx="18" fill="#0d0d1e"/>
+  <rect x="355" y="64" width="40" height="12" rx="6" fill="#1e1e2e"/>
+  <!-- Workout screen -->
+  <rect x="314" y="76" width="122" height="240" rx="8" fill="#0d0d1e"/>
+  <rect x="314" y="76" width="122" height="45" rx="8" fill="#0d2010"/>
+  <text x="375" y="94" font-family="Arial" font-size="9" font-weight="bold" fill="#18d26e" text-anchor="middle">Workout</text>
+  <text x="375" y="108" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Running • 5.2 km</text>
+  <!-- Map placeholder -->
+  <rect x="320" y="125" width="108" height="70" rx="4" fill="#0a1a0a"/>
+  <polyline points="325,185 340,165 358,172 372,155 388,160 400,148 415,158 425,145" fill="none" stroke="#18d26e" stroke-width="2.5"/>
+  <circle cx="425" cy="145" r="4" fill="#18d26e"/>
+  <!-- Progress bars -->
+  <rect x="320" y="208" width="108" height="6" rx="3" fill="#1a2a1a"/>
+  <rect x="320" y="208" width="78" height="6" rx="3" fill="#18d26e"/>
+  <text x="320" y="224" font-family="Arial" font-size="7" fill="#888">Distance 72%</text>
+  <rect x="320" y="232" width="108" height="6" rx="3" fill="#1a2a1a"/>
+  <rect x="320" y="232" width="55" height="6" rx="3" fill="#f39c12"/>
+  <text x="320" y="248" font-family="Arial" font-size="7" fill="#888">Calories 51%</text>
+  <!-- Timer -->
+  <text x="375" y="278" font-family="monospace" font-size="20" font-weight="bold" fill="#18d26e" text-anchor="middle">28:45</text>
+  <text x="375" y="292" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">Active Time</text>
+  <!-- Button -->
+  <rect x="345" y="300" width="60" height="22" rx="11" fill="#18d26e"/>
+  <text x="375" y="315" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle">PAUSE</text>
+
+  <!-- Decorative elements -->
+  <circle cx="300" cy="200" r="3" fill="#18d26e" opacity="0.6"/>
+  <circle cx="300" cy="200" r="80" fill="none" stroke="#18d26e" stroke-width="0.5" opacity="0.1"/>
+  <text x="300" y="370" font-family="Arial" font-size="13" fill="#ff6b9d" text-anchor="middle" opacity="0.7">Health Tracker App</text>
+</svg>

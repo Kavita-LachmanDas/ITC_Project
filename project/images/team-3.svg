@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+  <defs>
+    <linearGradient id="bgT3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a2638"/>
+    </linearGradient>
+    <radialGradient id="skinT3" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#fbe5c8"/>
+      <stop offset="100%" style="stop-color:#f0c090"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#bgT3)"/>
+  <!-- Tech/dev hoodie body -->
+  <ellipse cx="200" cy="520" rx="165" ry="145" fill="#2c3e50"/>
+  <path d="M35,440 Q75,340 148,330 L168,362 L200,375 L232,362 L252,330 Q325,340 365,440 L365,540 L35,540 Z" fill="#34495e"/>
+  <!-- Hoodie details -->
+  <path d="M168,330 L185,360 L200,345 L215,360 L232,330" fill="none" stroke="#2c3e50" stroke-width="3"/>
+  <!-- Pocket -->
+  <rect x="160" y="380" width="80" height="40" rx="6" fill="#2c3e50"/>
+  <!-- Dev sticker on hoodie -->
+  <rect x="250" y="360" width="50" height="28" rx="4" fill="#18d26e" opacity="0.9"/>
+  <text x="275" y="370" font-family="monospace" font-size="7" fill="#fff" text-anchor="middle">&lt;dev/&gt;</text>
+  <text x="275" y="381" font-family="monospace" font-size="6" fill="rgba(255,255,255,0.7)" text-anchor="middle">senior</text>
+  <!-- Neck -->
+  <rect x="183" y="293" width="34" height="50" fill="url(#skinT3)" rx="8"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="260" rx="67" ry="77" fill="url(#skinT3)"/>
+  <!-- Hair - short, light brown with side part -->
+  <ellipse cx="200" cy="195" rx="70" ry="48" fill="#8B6914"/>
+  <ellipse cx="192" cy="210" rx="68" ry="36" fill="url(#skinT3)"/>
+  <!-- Side part detail -->
+  <path d="M134,210 Q155,195 200,196 Q245,195 268,215" fill="#8B6914"/>
+  <ellipse cx="200" cy="215" rx="66" ry="34" fill="url(#skinT3)"/>
+  <!-- Glasses -->
+  <rect x="157" y="250" width="38" height="24" rx="10" fill="none" stroke="#555" stroke-width="2.5"/>
+  <rect x="205" y="250" width="38" height="24" rx="10" fill="none" stroke="#555" stroke-width="2.5"/>
+  <line x1="195" y1="263" x2="205" y2="263" stroke="#555" stroke-width="2.5"/>
+  <line x1="119" y1="263" x2="157" y2="263" stroke="#555" stroke-width="2"/>
+  <line x1="243" y1="263" x2="281" y2="263" stroke="#555" stroke-width="2"/>
+  <!-- Ears -->
+  <ellipse cx="134" cy="268" rx="11" ry="15" fill="#f0c090"/>
+  <ellipse cx="266" cy="268" rx="11" ry="15" fill="#f0c090"/>
+  <!-- Eyes behind glasses -->
+  <circle cx="176" cy="262" r="9" fill="#fff"/>
+  <circle cx="224" cy="262" r="9" fill="#fff"/>
+  <circle cx="177" cy="263" r="6" fill="#3d5a80"/>
+  <circle cx="225" cy="263" r="6" fill="#3d5a80"/>
+  <circle cx="179" cy="261" r="2.5" fill="#000"/>
+  <circle cx="227" cy="261" r="2.5" fill="#000"/>
+  <circle cx="181" cy="259" r="1.2" fill="#fff"/>
+  <circle cx="229" cy="259" r="1.2" fill="#fff"/>
+  <!-- Eyebrows -->
+  <path d="M160,246 Q176,240 192,246" stroke="#8B6914" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M208,246 Q224,240 240,246" stroke="#8B6914" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <ellipse cx="200" cy="278" rx="8" ry="6" fill="#dca86e"/>
+  <!-- Stubble hint -->
+  <ellipse cx="200" cy="300" rx="40" ry="18" fill="#c8a060" opacity="0.15"/>
+  <!-- Mouth - slight smirk -->
+  <path d="M184,296 Q200,308 220,300" stroke="#c07040" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Badge -->
+  <circle cx="330" cy="50" r="30" fill="#18d26e" opacity="0.15"/>
+  <text x="330" y="52" font-family="monospace" font-size="9" fill="#18d26e" text-anchor="middle">&lt;/&gt;</text>
+  <text x="330" y="64" font-family="Arial" font-size="7" fill="#18d26e" text-anchor="middle">DEV</text>
+</svg>

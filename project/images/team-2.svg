@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+  <defs>
+    <linearGradient id="bgT2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1a3a"/>
+      <stop offset="100%" style="stop-color:#1a0d2d"/>
+    </linearGradient>
+    <radialGradient id="skinT2" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#fad7a0"/>
+      <stop offset="100%" style="stop-color:#f0b27a"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#bgT2)"/>
+  <!-- Body - creative top -->
+  <ellipse cx="200" cy="520" rx="155" ry="135" fill="#8e44ad" opacity="0.9"/>
+  <!-- Creative top -->
+  <path d="M50,440 Q90,345 155,335 L175,365 L200,375 L225,365 L245,335 Q310,345 350,440 L350,540 L50,540 Z" fill="#9b59b6"/>
+  <!-- Collar detail -->
+  <path d="M175,335 L200,370 L225,335" fill="none" stroke="#6c3483" stroke-width="2"/>
+  <!-- Necklace -->
+  <path d="M172,338 Q200,355 228,338" fill="none" stroke="#f39c12" stroke-width="2" stroke-dasharray="3 2"/>
+  <circle cx="200" cy="355" r="4" fill="#f39c12"/>
+  <!-- Neck -->
+  <rect x="182" y="295" width="36" height="50" fill="url(#skinT2)" rx="8"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="262" rx="66" ry="76" fill="url(#skinT2)"/>
+  <!-- Hair - long, flowing, dark brown -->
+  <!-- Background hair layer -->
+  <ellipse cx="200" cy="195" rx="80" ry="55" fill="#4a2c0a"/>
+  <path d="M125,220 Q110,320 120,400 Q140,370 155,340 Q155,280 134,250 Z" fill="#4a2c0a"/>
+  <path d="M275,220 Q290,320 280,400 Q260,370 245,340 Q245,280 266,250 Z" fill="#4a2c0a"/>
+  <!-- Hair sheen -->
+  <path d="M155,195 Q170,170 200,165 Q180,175 165,200" fill="#6b3f10" opacity="0.5"/>
+  <!-- Face over hair -->
+  <ellipse cx="200" cy="265" rx="62" ry="72" fill="url(#skinT2)"/>
+  <!-- Ears -->
+  <ellipse cx="138" cy="268" rx="11" ry="15" fill="#f0b27a"/>
+  <!-- Earring -->
+  <circle cx="138" cy="276" r="5" fill="#f39c12"/>
+  <ellipse cx="262" cy="268" rx="11" ry="15" fill="#f0b27a"/>
+  <circle cx="262" cy="276" r="5" fill="#f39c12"/>
+  <!-- Eyes - larger, expressive -->
+  <ellipse cx="174" cy="258" rx="12" ry="13" fill="#fff"/>
+  <ellipse cx="226" cy="258" rx="12" ry="13" fill="#fff"/>
+  <!-- Lashes upper -->
+  <path d="M163,250 Q174,244 185,250" stroke="#2c2c2c" stroke-width="2" fill="#2c2c2c" opacity="0.4"/>
+  <path d="M215,250 Q226,244 237,250" stroke="#2c2c2c" stroke-width="2" fill="#2c2c2c" opacity="0.4"/>
+  <circle cx="176" cy="260" r="8" fill="#6b3f10"/>
+  <circle cx="228" cy="260" r="8" fill="#6b3f10"/>
+  <circle cx="178" cy="258" r="3" fill="#000"/>
+  <circle cx="230" cy="258" r="3" fill="#000"/>
+  <circle cx="180" cy="256" r="1.3" fill="#fff"/>
+  <circle cx="232" cy="256" r="1.3" fill="#fff"/>
+  <!-- Eyebrows - arched -->
+  <path d="M161,243 Q174,236 187,242" stroke="#4a2c0a" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M213,242 Q226,236 239,243" stroke="#4a2c0a" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="158" cy="278" rx="16" ry="8" fill="#ff9999" opacity="0.2"/>
+  <ellipse cx="242" cy="278" rx="16" ry="8" fill="#ff9999" opacity="0.2"/>
+  <!-- Nose -->
+  <ellipse cx="200" cy="276" rx="7" ry="5" fill="#e8a070"/>
+  <!-- Lips -->
+  <path d="M182,296 Q200,306 218,296" fill="#e74c3c" opacity="0.8"/>
+  <path d="M182,296 Q191,292 200,294 Q209,292 218,296" fill="#c0392b" opacity="0.6"/>
+  <!-- Badge -->
+  <circle cx="330" cy="50" r="30" fill="#9b59b6" opacity="0.2"/>
+  <text x="330" y="56" font-family="Arial" font-size="9" font-weight="bold" fill="#9b59b6" text-anchor="middle">DESIGN</text>
+</svg>

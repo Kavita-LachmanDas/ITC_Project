@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+  <defs>
+    <linearGradient id="bgT1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a3a"/>
+      <stop offset="100%" style="stop-color:#0d1e2d"/>
+    </linearGradient>
+    <radialGradient id="skinT1" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#f5cba7"/>
+      <stop offset="100%" style="stop-color:#e59866"/>
+    </radialGradient>
+    <clipPath id="circleClipT1">
+      <circle cx="200" cy="200" r="200"/>
+    </clipPath>
+  </defs>
+  <rect width="400" height="440" fill="url(#bgT1)"/>
+  <!-- Suit body -->
+  <ellipse cx="200" cy="520" rx="160" ry="140" fill="#1a1a2e"/>
+  <!-- Shirt/tie area -->
+  <rect x="170" y="360" width="60" height="120" fill="#f8f9fa"/>
+  <!-- Tie -->
+  <polygon points="200,360 192,400 200,500 208,400" fill="#18d26e"/>
+  <!-- Suit jacket -->
+  <path d="M40,440 Q80,350 150,340 L170,370 L200,380 L230,370 L250,340 Q320,350 360,440 L360,540 L40,540 Z" fill="#2c3e50"/>
+  <!-- Collar -->
+  <path d="M170,340 L200,380 L230,340 L220,335 L200,355 L180,335 Z" fill="#f8f9fa"/>
+  <!-- Neck -->
+  <rect x="180" y="295" width="40" height="55" fill="url(#skinT1)" rx="8"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="265" rx="68" ry="78" fill="url(#skinT1)"/>
+  <!-- Hair - short dark professional -->
+  <ellipse cx="200" cy="200" rx="68" ry="45" fill="#2c2c2c"/>
+  <ellipse cx="200" cy="215" rx="68" ry="35" fill="url(#skinT1)"/>
+  <!-- Ears -->
+  <ellipse cx="134" cy="268" rx="12" ry="16" fill="#e59866"/>
+  <ellipse cx="266" cy="268" rx="12" ry="16" fill="#e59866"/>
+  <!-- Eyes -->
+  <ellipse cx="175" cy="260" rx="10" ry="11" fill="#fff"/>
+  <ellipse cx="225" cy="260" rx="10" ry="11" fill="#fff"/>
+  <circle cx="177" cy="261" r="7" fill="#3d2b1f"/>
+  <circle cx="227" cy="261" r="7" fill="#3d2b1f"/>
+  <circle cx="179" cy="259" r="2.5" fill="#000"/>
+  <circle cx="229" cy="259" r="2.5" fill="#000"/>
+  <circle cx="181" cy="257" r="1.2" fill="#fff"/>
+  <circle cx="231" cy="257" r="1.2" fill="#fff"/>
+  <!-- Eyebrows -->
+  <path d="M163,247 Q175,241 187,247" stroke="#2c2c2c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M213,247 Q225,241 237,247" stroke="#2c2c2c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <ellipse cx="200" cy="278" rx="8" ry="6" fill="#d4956a"/>
+  <circle cx="194" cy="280" r="4" fill="#c47d50"/>
+  <circle cx="206" cy="280" r="4" fill="#c47d50"/>
+  <!-- Smile -->
+  <path d="M183,296 Q200,310 217,296" stroke="#c47d50" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Teeth hint -->
+  <path d="M186,298 Q200,308 214,298" stroke="#fff" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <!-- Green accent badge -->
+  <circle cx="330" cy="50" r="30" fill="#18d26e" opacity="0.15"/>
+  <circle cx="330" cy="50" r="20" fill="#18d26e" opacity="0.2"/>
+  <text x="330" y="56" font-family="Arial" font-size="11" font-weight="bold" fill="#18d26e" text-anchor="middle">CEO</text>
+</svg>

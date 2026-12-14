@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f4f0"/>
+      <stop offset="100%" style="stop-color:#ede8e3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg3)"/>
+  <!-- Brand cards / mockups -->
+  <!-- Business card dark -->
+  <rect x="60" y="60" width="210" height="120" rx="8" fill="#1a1a1a"/>
+  <rect x="75" y="80" width="60" height="60" rx="4" fill="#18d26e" opacity="0.9"/>
+  <text x="105" y="118" font-family="Arial" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">R</text>
+  <text x="155" y="100" font-family="Arial" font-size="13" font-weight="bold" fill="#fff">REGNA</text>
+  <text x="155" y="116" font-family="Arial" font-size="8" fill="#888">CREATIVE STUDIO</text>
+  <line x1="145" y1="124" x2="255" y2="124" stroke="#18d26e" stroke-width="1" opacity="0.4"/>
+  <text x="155" y="136" font-family="Arial" font-size="7" fill="#666">hello@regna.com</text>
+  <text x="155" y="148" font-family="Arial" font-size="7" fill="#666">+1 555 012 3456</text>
+  <!-- Tagline -->
+  <rect x="60" y="192" width="210" height="40" rx="4" fill="#18d26e"/>
+  <text x="165" y="217" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">CREATIVE . BOLD . UNIQUE</text>
+
+  <!-- Business card light -->
+  <rect x="60" y="246" width="210" height="110" rx="8" fill="#fff" filter="drop-shadow(0 2px 8px rgba(0,0,0,0.1))"/>
+  <rect x="60" y="246" width="6" height="110" rx="4" fill="#18d26e"/>
+  <text x="85" y="275" font-family="Arial" font-size="14" font-weight="bold" fill="#1a1a1a">REGNA</text>
+  <text x="85" y="290" font-family="Arial" font-size="8" fill="#18d26e" letter-spacing="2">CREATIVE STUDIO</text>
+  <text x="85" y="316" font-family="Arial" font-size="8" fill="#888">Walter White</text>
+  <text x="85" y="328" font-family="Arial" font-size="8" fill="#18d26e">CEO & Founder</text>
+  <text x="85" y="344" font-family="Arial" font-size="7" fill="#aaa">hello@regna.com  •  +1 555 012 3456</text>
+
+  <!-- Logo variations -->
+  <rect x="295" y="60" width="245" height="130" rx="8" fill="#fff" filter="drop-shadow(0 2px 8px rgba(0,0,0,0.08))"/>
+  <text x="418" y="85" font-family="Arial" font-size="10" fill="#aaa" text-anchor="middle">LOGO VARIATIONS</text>
+  <!-- Version 1: dark bg -->
+  <rect x="310" y="94" width="70" height="40" rx="4" fill="#1a1a1a"/>
+  <text x="345" y="120" font-family="Arial" font-size="14" font-weight="bold" fill="#18d26e" text-anchor="middle">Reg<tspan fill="#fff">na</tspan></text>
+  <!-- Version 2: green bg -->
+  <rect x="390" y="94" width="70" height="40" rx="4" fill="#18d26e"/>
+  <text x="425" y="120" font-family="Arial" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">REGNA</text>
+  <!-- Version 3: light -->
+  <rect x="470" y="94" width="58" height="40" rx="4" fill="#f5f5f5"/>
+  <text x="499" y="120" font-family="Arial" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="middle">R.</text>
+
+  <!-- Color palette -->
+  <rect x="295" y="205" width="245" height="80" rx="8" fill="#fff" filter="drop-shadow(0 2px 8px rgba(0,0,0,0.08))"/>
+  <text x="418" y="225" font-family="Arial" font-size="10" fill="#aaa" text-anchor="middle">BRAND PALETTE</text>
+  <rect x="310" y="234" width="36" height="36" rx="4" fill="#18d26e"/>
+  <text x="328" y="278" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">#18D26E</text>
+  <rect x="354" y="234" width="36" height="36" rx="4" fill="#1a1a1a"/>
+  <text x="372" y="278" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">#1A1A1A</text>
+  <rect x="398" y="234" width="36" height="36" rx="4" fill="#ffffff" stroke="#eee" stroke-width="1"/>
+  <text x="416" y="278" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">#FFFFFF</text>
+  <rect x="442" y="234" width="36" height="36" rx="4" fill="#3498db"/>
+  <text x="460" y="278" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">#3498DB</text>
+  <rect x="486" y="234" width="36" height="36" rx="4" fill="#f39c12"/>
+  <text x="504" y="278" font-family="Arial" font-size="7" fill="#888" text-anchor="middle">#F39C12</text>
+
+  <!-- Typography sample -->
+  <rect x="295" y="300" width="245" height="62" rx="8" fill="#fff" filter="drop-shadow(0 2px 8px rgba(0,0,0,0.08))"/>
+  <text x="310" y="318" font-family="Georgia" font-size="14" font-weight="bold" fill="#1a1a1a">Aa</text>
+  <text x="335" y="316" font-family="Arial" font-size="10" fill="#aaa">Raleway / Open Sans</text>
+  <text x="310" y="338" font-family="Arial" font-size="8" fill="#18d26e">ABCDEFGHIJKLMNOPQRSTUVWXYZ</text>
+  <text x="310" y="352" font-family="Arial" font-size="8" fill="#888">abcdefghijklmnopqrstuvwxyz 0123456789</text>
+
+  <text x="300" y="385" font-family="Arial" font-size="12" fill="#18d26e" opacity="0.7">Brand Identity Design</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+  <defs>
+    <linearGradient id="bgT4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a1a"/>
+      <stop offset="100%" style="stop-color:#0d1e0d"/>
+    </linearGradient>
+    <radialGradient id="skinT4" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#c68642"/>
+      <stop offset="100%" style="stop-color:#a0522d"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#bgT4)"/>
+  <!-- Professional blazer body -->
+  <ellipse cx="200" cy="520" rx="160" ry="140" fill="#18d26e" opacity="0.3"/>
+  <path d="M40,440 Q80,345 152,335 L172,365 L200,378 L228,365 L248,335 Q320,345 360,440 L360,540 L40,540 Z" fill="#1a4a2e"/>
+  <!-- Blazer lapels -->
+  <path d="M172,335 L190,368 L200,355 L210,368 L228,335 L218,330 L200,350 L182,330 Z" fill="#f8f9fa"/>
+  <!-- Blouse under blazer -->
+  <rect x="186" y="355" width="28" height="80" fill="#18d26e" opacity="0.7"/>
+  <!-- Neck -->
+  <rect x="183" y="294" width="34" height="52" fill="url(#skinT4)" rx="8"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="263" rx="65" ry="76" fill="url(#skinT4)"/>
+  <!-- Hair - natural coils/curls, dark -->
+  <ellipse cx="200" cy="193" rx="78" ry="58" fill="#1a0a05"/>
+  <!-- Hair texture/volume -->
+  <ellipse cx="175" cy="188" rx="35" ry="38" fill="#2a1005"/>
+  <ellipse cx="225" cy="188" rx="35" ry="38" fill="#2a1005"/>
+  <ellipse cx="200" cy="180" rx="42" ry="32" fill="#1a0a05"/>
+  <ellipse cx="200" cy="215" rx="65" ry="38" fill="url(#skinT4)"/>
+  <!-- Curl details -->
+  <path d="M125,215 Q118,250 128,280" stroke="#2a1005" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M135,208 Q126,240 134,268" stroke="#1a0a05" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M275,215 Q282,250 272,280" stroke="#2a1005" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M265,208 Q274,240 266,268" stroke="#1a0a05" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Ears -->
+  <ellipse cx="136" cy="270" rx="11" ry="15" fill="#a0522d"/>
+  <ellipse cx="264" cy="270" rx="11" ry="15" fill="#a0522d"/>
+  <!-- Earrings - small hoops -->
+  <circle cx="136" cy="278" r="6" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <circle cx="264" cy="278" r="6" fill="none" stroke="#f39c12" stroke-width="2"/>
+  <!-- Eyes - large, expressive, dark -->
+  <ellipse cx="174" cy="258" rx="13" ry="13" fill="#fff"/>
+  <ellipse cx="226" cy="258" rx="13" ry="13" fill="#fff"/>
+  <circle cx="176" cy="260" r="9" fill="#2c1a08"/>
+  <circle cx="228" cy="260" r="9" fill="#2c1a08"/>
+  <circle cx="178" cy="258" r="3.5" fill="#0d0808"/>
+  <circle cx="230" cy="258" r="3.5" fill="#0d0808"/>
+  <circle cx="181" cy="255" r="1.5" fill="#fff"/>
+  <circle cx="233" cy="255" r="1.5" fill="#fff"/>
+  <!-- Lash detail -->
+  <path d="M162,250 Q174,243 186,249" stroke="#1a0a05" stroke-width="2.5" fill="#1a0a05" opacity="0.5"/>
+  <path d="M214,249 Q226,243 238,250" stroke="#1a0a05" stroke-width="2.5" fill="#1a0a05" opacity="0.5"/>
+  <!-- Eyebrows - full, natural -->
+  <path d="M160,243 Q174,237 188,243" stroke="#1a0a05" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M212,243 Q226,237 240,243" stroke="#1a0a05" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Nose - broad, defined -->
+  <ellipse cx="200" cy="278" rx="10" ry="7" fill="#8B4513"/>
+  <circle cx="192" cy="281" r="5" fill="#7a3c10"/>
+  <circle cx="208" cy="281" r="5" fill="#7a3c10"/>
+  <!-- Warm smile / lips -->
+  <path d="M182,298 Q200,312 218,298" fill="#c0392b" opacity="0.85"/>
+  <path d="M183,298 Q200,304 217,298" fill="#e74c3c" opacity="0.5"/>
+  <!-- Teeth -->
+  <path d="M186,300 Q200,308 214,300" stroke="#fff" stroke-width="2" fill="none" opacity="0.7"/>
+  <!-- Cheek warmth -->
+  <ellipse cx="156" cy="276" rx="18" ry="10" fill="#ff6b35" opacity="0.12"/>
+  <ellipse cx="244" cy="276" rx="18" ry="10" fill="#ff6b35" opacity="0.12"/>
+  <!-- Badge -->
+  <circle cx="330" cy="50" r="30" fill="#18d26e" opacity="0.2"/>
+  <text x="330" y="52" font-family="Arial" font-size="8" font-weight="bold" fill="#18d26e" text-anchor="middle">MRKTG</text>
+  <text x="330" y="64" font-family="Arial" font-size="7" fill="#18d26e" text-anchor="middle">STRATEGY</text>
+</svg>

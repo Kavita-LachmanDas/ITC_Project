@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#1a2638"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#ffd700"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg6)"/>
+  <!-- Sky gradient for travel app -->
+  <rect x="0" y="0" width="600" height="200" fill="#1a3a5c" opacity="0.5"/>
+  <!-- Two phone mockups -->
+  <!-- Phone 1 - main screen -->
+  <rect x="145" y="30" width="150" height="300" rx="22" fill="#0d0d1e"/>
+  <rect x="149" y="34" width="142" height="292" rx="20" fill="#0a1a30"/>
+  <rect x="184" y="34" width="50" height="14" rx="7" fill="#0d0d1e"/>
+  <!-- Map background -->
+  <rect x="149" y="48" width="142" height="140" fill="#0d2240"/>
+  <!-- Map lines -->
+  <g stroke="#1a3a5c" stroke-width="1.5" fill="none" opacity="0.8">
+    <line x1="149" y1="80" x2="291" y2="80"/>
+    <line x1="149" y1="110" x2="291" y2="110"/>
+    <line x1="149" y1="140" x2="291" y2="140"/>
+    <line x1="180" y1="48" x2="180" y2="188"/>
+    <line x1="220" y1="48" x2="220" y2="188"/>
+    <line x1="260" y1="48" x2="260" y2="188"/>
+  </g>
+  <!-- Route line -->
+  <polyline points="165,170 185,145 210,130 240,118 268,100 280,85" stroke="#18d26e" stroke-width="2.5" fill="none"/>
+  <!-- Origin pin -->
+  <circle cx="165" cy="170" r="6" fill="#18d26e"/>
+  <circle cx="165" cy="170" r="3" fill="#fff"/>
+  <!-- Destination pin -->
+  <polygon points="280,75 274,90 280,87 286,90" fill="#ff6b35"/>
+  <circle cx="280" cy="75" r="5" fill="#ff6b35"/>
+  <circle cx="280" cy="75" r="2.5" fill="#fff"/>
+  <!-- App UI over map -->
+  <rect x="149" y="188" width="142" height="138" fill="#0d1a2e"/>
+  <!-- Search bar -->
+  <rect x="157" y="196" width="126" height="22" rx="11" fill="#1a2a3e"/>
+  <text x="175" y="212" font-family="Arial" font-size="8" fill="#888">Search destination...</text>
+  <circle cx="274" cy="207" r="7" fill="#18d26e"/>
+  <text x="274" y="210.5" font-family="Arial" font-size="8" fill="#fff" text-anchor="middle">→</text>
+  <!-- Destination card -->
+  <rect x="157" y="224" width="60" height="52" rx="6" fill="#1a2a3e"/>
+  <text x="187" y="244" font-family="Arial" font-size="14" text-anchor="middle">🗼</text>
+  <text x="187" y="258" font-family="Arial" font-size="7" fill="#fff" text-anchor="middle">Paris</text>
+  <text x="187" y="268" font-family="Arial" font-size="7" fill="#18d26e" text-anchor="middle">$890</text>
+  <rect x="223" y="224" width="60" height="52" rx="6" fill="#1a2a3e"/>
+  <text x="253" y="244" font-family="Arial" font-size="14" text-anchor="middle">🗽</text>
+  <text x="253" y="258" font-family="Arial" font-size="7" fill="#fff" text-anchor="middle">New York</text>
+  <text x="253" y="268" font-family="Arial" font-size="7" fill="#18d26e" text-anchor="middle">$650</text>
+  <!-- Book button -->
+  <rect x="157" y="284" width="126" height="22" rx="11" fill="#18d26e"/>
+  <text x="220" y="299" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle">BOOK NOW</text>
+  <!-- Bottom nav -->
+  <rect x="149" y="310" width="142" height="16" fill="#0d1218"/>
+  <text x="175" y="321" font-family="Arial" font-size="10" text-anchor="middle">🏠</text>
+  <text x="205" y="321" font-family="Arial" font-size="10" text-anchor="middle">🔍</text>
+  <text x="235" y="321" font-family="Arial" font-size="10" text-anchor="middle">🗺️</text>
+  <text x="265" y="321" font-family="Arial" font-size="10" text-anchor="middle">👤</text>
+
+  <!-- Phone 2 - flight booking -->
+  <rect x="315" y="50" width="145" height="290" rx="22" fill="#0d0d1e" opacity="0.9"/>
+  <rect x="319" y="54" width="137" height="282" rx="20" fill="#0a1218"/>
+  <rect x="352" y="54" width="48" height="14" rx="7" fill="#0d0d1e"/>
+  <!-- Flight screen header -->
+  <rect x="319" y="68" width="137" height="40" fill="#18d26e" opacity="0.9"/>
+  <text x="387" y="84" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">✈ FlightBook</text>
+  <text x="387" y="98" font-family="Arial" font-size="7" fill="rgba(255,255,255,0.8)" text-anchor="middle">New York → London</text>
+  <!-- Route visual -->
+  <text x="332" y="130" font-family="Arial" font-size="8" fill="#888">JFK</text>
+  <text x="449" y="130" font-family="Arial" font-size="8" fill="#888">LHR</text>
+  <line x1="344" y1="135" x2="445" y2="135" stroke="#243444" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="387" y="128" font-family="Arial" font-size="14" text-anchor="middle">✈</text>
+  <!-- Flight details -->
+  <rect x="327" y="145" width="119" height="68" rx="6" fill="#0d1a28"/>
+  <text x="337" y="162" font-family="Arial" font-size="8" fill="#aaa">Date: Dec 20, 2024</text>
+  <text x="337" y="176" font-family="Arial" font-size="8" fill="#aaa">Duration: 7h 15m</text>
+  <text x="337" y="190" font-family="Arial" font-size="8" fill="#aaa">Class: Business</text>
+  <text x="337" y="204" font-family="Arial" font-size="9" font-weight="bold" fill="#18d26e">$1,249 / person</text>
+  <!-- Seat selector -->
+  <text x="337" y="228" font-family="Arial" font-size="8" fill="#888">Select Seat</text>
+  <g fill="#1a2a3e">
+    <rect x="327" y="232" width="12" height="10" rx="2"/><rect x="342" y="232" width="12" height="10" rx="2"/>
+    <rect x="362" y="232" width="12" height="10" rx="2"/><rect x="377" y="232" width="12" height="10" rx="2"/>
+    <rect x="397" y="232" width="12" height="10" rx="2"/><rect x="412" y="232" width="12" height="10" rx="2"/>
+    <rect x="327" y="246" width="12" height="10" rx="2"/><rect x="342" y="246" width="12" height="10" rx="2"/>
+    <rect x="412" y="246" width="12" height="10" rx="2"/>
+  </g>
+  <rect x="362" y="246" width="12" height="10" rx="2" fill="#18d26e"/>
+  <rect x="377" y="246" width="12" height="10" rx="2" fill="#18d26e"/>
+  <rect x="397" y="246" width="12" height="10" rx="2" fill="#243444" opacity="0.4"/>
+  <!-- Confirm button -->
+  <rect x="327" y="265" width="119" height="22" rx="11" fill="#18d26e"/>
+  <text x="387" y="280" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle">CONFIRM BOOKING</text>
+  <!-- Price -->
+  <text x="387" y="308" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">Total: $2,498</text>
+  <text x="387" y="322" font-family="Arial" font-size="7" fill="#18d26e" text-anchor="middle">Free cancellation within 24h</text>
+
+  <text x="300" y="384" font-family="Arial" font-size="13" fill="#18d26e" text-anchor="middle" opacity="0.8">Travel Booking App</text>
+</svg>
