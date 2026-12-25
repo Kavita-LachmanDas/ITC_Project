@@ -79,7 +79,7 @@ ul  { list-style: none; padding: 0; margin: 0; }
 }
 
 .section-title .label {
-  display: inline-block;
+  display: block;
   font-family: 'Raleway', sans-serif;
   font-size: 11px;
   font-weight: 700;
@@ -91,6 +91,9 @@ ul  { list-style: none; padding: 0; margin: 0; }
   padding: 5px 16px;
   border-radius: var(--radius-pill);
   margin-bottom: 16px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .section-title h2 {
@@ -113,17 +116,19 @@ ul  { list-style: none; padding: 0; margin: 0; }
   height: 4px;
   background: linear-gradient(90deg, var(--green), transparent);
   border-radius: 2px;
-  bottom: -14px;
+  bottom: -32px;
   left: 50%;
   transform: translateX(-50%);
 }
 
 .section-title.text-start h2::after { left: 0; transform: none; }
 
+.section-title.text-start .label { margin-left: 0; margin-right: 0; }
+
 .section-title p {
   font-size: 15.5px;
   color: #8a94a6;
-  margin-top: 30px;
+  margin-top: 56px;
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
