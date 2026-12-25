@@ -614,6 +614,12 @@ ul  { list-style: none; padding: 0; margin: 0; }
   color: var(--white);
 }
 
+.btn-green-sm {
+  padding: 8px 20px;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+}
+
 .btn-outline-green {
   display: inline-flex;
   align-items: center;
@@ -1790,6 +1796,16 @@ ul  { list-style: none; padding: 0; margin: 0; }
 .map-inner h4 { font-size: 24px; font-weight: 800; color: var(--white); margin-bottom: 8px; }
 
 .map-inner p { color: rgba(255,255,255,0.55); font-size: 15px; margin: 0; }
+
+.map-inner .btn-green-sm {
+  padding: 9px 22px;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+  width: auto !important;
+  max-width: fit-content;
+  display: inline-flex !important;
+  margin: 0 auto;
+}
 
 /* ============================================================
    RESPONSIVE
